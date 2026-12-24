@@ -8,14 +8,6 @@ career-ops (`cv.md`), each project is described as its own README does, and
 unfinished projects go under "In progress". The headline matches LinkedIn,
 the CV and the `chorrell` profile; change them together.
 
-## Structure
-
-```text
-├── profile/README.md           # The organization profile
-├── .pre-commit-config.yaml     # gitleaks, markdownlint-cli2 (Docker), hygiene hooks, zizmor
-└── .github/workflows/          # Stubs calling chorrell/workflows@v1: markdownlint, pre-commit, zizmor, dependabot-automerge
-```
-
 ## Rules
 
 - **Link repositories where they live now.** When a repository moves from
